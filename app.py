@@ -15,7 +15,7 @@ async function generate() {
   const response = await fetch('/generate');
   const data = await response.json();
   box.innerHTML = data.names.map(n =>
-    '<p>@' + n + ' — غير مفحوص</p>'
+    '<p>@' + n + ' —مفحوص</p>'
   ).join('');
 }
 </script>
